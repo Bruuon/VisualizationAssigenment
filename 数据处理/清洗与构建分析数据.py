@@ -6,10 +6,12 @@ VAST 2025 MC2 三源知识图谱清洗、多源对齐与稳健性预计算脚本
 2. 地点经纬度字段颠倒校准（原始 place 节点将经度 -165.x 存入 lat、纬度 39.x 存入 lon，与 oceanus_map.geojson 对齐修正）；
 3. 出行日期跨纪年格式标准化（保留 '0040' 与 '2040' 原始批次标记，同时对齐至统一月日时间轴）；
 4. 渔业方（FILAH）、旅游方（TROUT）与调查记者（journalist）三份图谱按唯一记录编号独立对齐，杜绝叠加重复计数；
-5. 发言立场四分类（支持 / 反对 / 中立 / 未记录态度）与逐一剔除单一议题前后的倾向变化预计算。
+5. 发言立场四分类（支持 / 反对 / 中立 / 未记录态度）与逐一剔除单一议题前后的倾向变化预计算；
+6. 按渔业、旅游、记者三份资料分别导出数据文件和委员态度统计表（`数据处理/output/`），字段见 `数据处理/字段格式约定.md`。
 """
 
 from __future__ import annotations
+import csv
 import json
 import os
 import re
@@ -20,6 +22,17 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 ZIP_PATH = BASE_DIR / "补充资料" / "题8" / "VAST2025_MC2.zip"
 OUT_JSON = BASE_DIR / "web" / "src" / "data" / "mc2_bundle.json"
+EXPORT_DIR = BASE_DIR / "数据处理" / "output"
+SPEC_VERSION = "字段格式约定 v1.2"
+
+SOURCE_ZH = {
+    "filah": "渔业协会（FILAH）",
+    "trout": "旅游协会（TROUT）",
+    "journalist": "调查记者（journalist）",
+}
+STANCE_ORDER = ["support", "oppose", "neutral", "unrecorded"]
+STANCE_ZH = {"support": "支持", "oppose": "反对", "neutral": "中立", "unrecorded": "未记录"}
+CALIBER_ZH = {"A": "A 只算讨论", "B": "B 讨论加计划"}
 
 MEMBER_META = {
     "Seal": {
@@ -262,6 +275,104 @@ def classify_stance(sent):
     if sent < 0:
         return "oppose"
     return "neutral"
+
+
+def stance_counts(rows):
+    """四类态度计数，四类都列出（没有的记 0），另附合计。"""
+    c = Counter(p["stance"] for p in rows)
+    counts = {s: c.get(s, 0) for s in STANCE_ORDER}
+    counts["total"] = len(rows)
+    return counts
+
+
+def caliber_split(rows):
+    """口径 A：只算讨论；口径 B：讨论加计划。"""
+    return {"A": [p for p in rows if p["kind"] == "discussion"], "B": list(rows)}
+
+
+def export_per_source(bundle):
+    """按渔业、旅游、记者三份资料分别导出数据文件，并输出委员四类态度统计表。
+
+    - 每份文件只保留该资料中出现的记录（对应 inSources 为 true）。
+    - 出行的停靠点也按该资料过滤，zonesVisited / namedStops 按剩下的停靠点重算，
+      避免渔业卷直接读到记者卷的完整停靠点（见字段格式约定 5.2 节）。
+    - 三份资料中同一条记录的取值一致（已核对原始数据），统一沿用清洗后的值。
+    """
+    EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+    csv_rows = []
+    written = []
+
+    for src, src_zh in SOURCE_ZH.items():
+        parts = [p for p in bundle["participations"] if p["inSources"][src]]
+        member_parts = [p for p in parts if p["actorType"] == "person"]
+
+        trips = []
+        for tr in bundle["trips"]:
+            if not tr["inSources"][src]:
+                continue
+            stops = [st for st in tr["stops"] if st["inSources"][src]]
+            trip = dict(tr)
+            trip["stops"] = stops
+            trip["zonesVisited"] = list(dict.fromkeys(st["zone"] for st in stops))
+            trip["namedStops"] = [st["label"] for st in stops if st["isNamedLandmark"]]
+            trips.append(trip)
+
+        by_member = {}
+        for mid in MEMBER_ORDER:
+            rows = caliber_split([p for p in member_parts if p["actorId"] == mid])
+            by_member[mid] = {k: stance_counts(v) for k, v in rows.items()}
+        all_rows = caliber_split(member_parts)
+        all_members = {k: stance_counts(v) for k, v in all_rows.items()}
+
+        payload = {
+            "meta": {
+                "source": src,
+                "sourceZh": src_zh,
+                "spec": SPEC_VERSION,
+                "generatedFrom": "补充资料/题8/VAST2025_MC2.zip",
+                "counts": {
+                    "participations": len(parts),
+                    "memberParticipationsA": all_members["A"]["total"],
+                    "memberParticipationsB": all_members["B"]["total"],
+                    "memberDistinctItemsA": len({p["itemId"] for p in all_rows["A"]}),
+                    "memberDistinctItemsB": len({p["itemId"] for p in all_rows["B"]}),
+                    "items": sum(1 for i in bundle["items"] if i["inSources"][src]),
+                    "places": sum(1 for p in bundle["places"] if p["inSources"][src]),
+                    "trips": len(trips),
+                    "tripsWithStops": sum(1 for t in trips if t["stops"]),
+                },
+            },
+            "memberStanceStats": {
+                "byMember": by_member,
+                "allMembers": all_members,
+            },
+            "members": bundle["members"],
+            "topics": bundle["topics"],
+            "organizations": bundle["organizations"],
+            "items": [i for i in bundle["items"] if i["inSources"][src]],
+            "participations": parts,
+            "places": [p for p in bundle["places"] if p["inSources"][src]],
+            "trips": trips,
+        }
+        out_path = EXPORT_DIR / f"{src}.json"
+        out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        written.append((out_path, payload["meta"]["counts"]))
+
+        for cal in ("A", "B"):
+            for mid in MEMBER_ORDER:
+                csv_rows.append((cal, src, mid, by_member[mid][cal]))
+            csv_rows.append((cal, src, "全体委员合计（发言人次）", all_members[cal]))
+
+    csv_path = EXPORT_DIR / "委员态度统计.csv"
+    csv_rows.sort(key=lambda r: (r[0], list(SOURCE_ZH).index(r[1])))
+    # utf-8-sig：Excel 直接双击打开时中文不乱码
+    with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["口径", "资料来源", "委员"] + [STANCE_ZH[s] for s in STANCE_ORDER] + ["合计"])
+        for cal, src, who, counts in csv_rows:
+            w.writerow([CALIBER_ZH[cal], SOURCE_ZH[src], who] + [counts[s] for s in STANCE_ORDER] + [counts["total"]])
+    written.append((csv_path, {"rows": len(csv_rows)}))
+    return written
 
 
 def main():
@@ -691,6 +802,10 @@ def main():
     print("Top 6 Leave-One-Out impacts:")
     for row in leave_one_out[:6]:
         print(" ", row)
+
+    print("Per-source exports:")
+    for path, counts in export_per_source(bundle):
+        print(f"  {path.relative_to(BASE_DIR)}  {json.dumps(counts, ensure_ascii=False)}")
 
 
 if __name__ == "__main__":
