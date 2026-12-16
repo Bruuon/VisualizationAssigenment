@@ -3,6 +3,7 @@
 ~$*
 *.tmp
 tmp/
+__pycache__/
 
 # Frontend dependencies & build artifacts
 web/node_modules/
