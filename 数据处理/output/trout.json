@@ -1,0 +1,6499 @@
+{
+  "meta": {
+    "source": "trout",
+    "sourceZh": "旅游协会（TROUT）",
+    "spec": "字段格式约定 v1.2",
+    "generatedFrom": "补充资料/题8/VAST2025_MC2.zip",
+    "counts": {
+      "participations": 94,
+      "memberParticipationsA": 30,
+      "memberParticipationsB": 54,
+      "memberDistinctItemsA": 29,
+      "memberDistinctItemsB": 52,
+      "items": 72,
+      "places": 33,
+      "trips": 18,
+      "tripsWithStops": 18
+    }
+  },
+  "memberStanceStats": {
+    "byMember": {
+      "Tante Titan": {
+        "A": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        },
+        "B": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        }
+      },
+      "Simone Kat": {
+        "A": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        },
+        "B": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        }
+      },
+      "Carol Limpet": {
+        "A": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        },
+        "B": {
+          "support": 0,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 0
+        }
+      },
+      "Teddy Goldstein": {
+        "A": {
+          "support": 6,
+          "oppose": 4,
+          "neutral": 0,
+          "unrecorded": 3,
+          "total": 13
+        },
+        "B": {
+          "support": 10,
+          "oppose": 6,
+          "neutral": 0,
+          "unrecorded": 6,
+          "total": 22
+        }
+      },
+      "Ed Helpsford": {
+        "A": {
+          "support": 8,
+          "oppose": 0,
+          "neutral": 2,
+          "unrecorded": 0,
+          "total": 10
+        },
+        "B": {
+          "support": 16,
+          "oppose": 0,
+          "neutral": 4,
+          "unrecorded": 0,
+          "total": 20
+        }
+      },
+      "Seal": {
+        "A": {
+          "support": 7,
+          "oppose": 0,
+          "neutral": 0,
+          "unrecorded": 0,
+          "total": 7
+        },
+        "B": {
+          "support": 11,
+          "oppose": 0,
+          "neutral": 1,
+          "unrecorded": 0,
+          "total": 12
+        }
+      }
+    },
+    "allMembers": {
+      "A": {
+        "support": 21,
+        "oppose": 4,
+        "neutral": 2,
+        "unrecorded": 3,
+        "total": 30
+      },
+      "B": {
+        "support": 37,
+        "oppose": 6,
+        "neutral": 5,
+        "unrecorded": 6,
+        "total": 54
+      }
+    }
+  },
+  "members": [
+    {
+      "id": "Tante Titan",
+      "nameZh": "Tante Titan（委员）",
+      "shortZh": "Tante Titan",
+      "role": "Member",
+      "roleZh": "委员会委员",
+      "camp": "ceremonial",
+      "campZh": "热衷立碑改名 / 附和文旅",
+      "summary": "全案最大盲区：在渔业方与旅游方卷宗中会议参与均为 0 条，但在记者完整卷宗中高达 54 条（28 场讨论 + 26 项计划，全员第一）——其中 63%（34 条）全花在立雕像、公园港区改名等仪式性虚务上，其余 20 条温和支持文旅活动。"
+    },
+    {
+      "id": "Simone Kat",
+      "nameZh": "Simone Kat（委员）",
+      "shortZh": "Simone Kat",
+      "role": "Member",
+      "roleZh": "委员会委员",
+      "camp": "tourism",
+      "campZh": "鲜明亲旅游 / 反大渔船与保障房",
+      "summary": "旅游业最激进的代言人（24 条旅游表态全数高分支持，均值 +0.88），因担心抢占旅游短租房源而强烈反对渔工保障房（-1.0）及大型起重机（-0.5）；旅游方把她的 45 条会议表态删得一干二净。"
+    },
+    {
+      "id": "Carol Limpet",
+      "nameZh": "Carol Limpet（委员）",
+      "shortZh": "Carol Limpet",
+      "role": "Member",
+      "roleZh": "委员会委员",
+      "camp": "tourism",
+      "campZh": "亲旅游与社区文化",
+      "summary": "积极支持海洋观景台、海滨集市与海鲜节等文旅项目（均值 +0.70），无任何反对票；公务出行次数排全员第一（69 趟），旅游方同样将她的 21 条会议表态全部隐瞒。"
+    },
+    {
+      "id": "Teddy Goldstein",
+      "nameZh": "Teddy Goldstein（财务）",
+      "shortZh": "Teddy Goldstein",
+      "role": "Treasurer",
+      "roleZh": "财务主管",
+      "camp": "fishing",
+      "campZh": "鲜明亲渔业 / 反旅游扩建",
+      "summary": "大小渔船基建项目的坚定支持者（+0.5 ~ +1.0），对扩建旅游码头与海洋观景台明确投反对票（-0.5）；渔业方将他完全隐去（0 条），旅游方则拿他当“委员会偏袒渔业”的头号靶子。"
+    },
+    {
+      "id": "Ed Helpsford",
+      "nameZh": "Ed Helpsford（副主席）",
+      "shortZh": "Ed Helpsford",
+      "role": "Vice Chair",
+      "roleZh": "委员会副主席",
+      "camp": "fishing",
+      "campZh": "偏重基层渔民与民生",
+      "summary": "力挺渔工保障房与小型渔船卸货吊机（评分 +1.0，坦言侄子正愁租不到房），对低冲突文旅活动（集市、音乐会）也持开放支持；但在渔业方卷宗中被整个人抹去（0 条）。"
+    },
+    {
+      "id": "Seal",
+      "nameZh": "Seal（主席）",
+      "shortZh": "Seal",
+      "role": "Committee Chair",
+      "roleZh": "委员会主席",
+      "camp": "neutral",
+      "campZh": "温和中立 / 怕麻烦",
+      "summary": "几乎在所有议题上都保持 0 ~ +0.2 的微弱附和，口头禅是“虽然头疼但别人愿干就行”，在渔业与旅游两份残缺卷宗中记录完全一致（均为 7 场讨论、5 项计划）。"
+    }
+  ],
+  "topics": [
+    {
+      "id": "expanding_tourist_wharf",
+      "nameZh": "扩建旅游码头设施",
+      "detailZh": "扩建 Haacklee 旅游码头及配套接待设施",
+      "category": "tourism",
+      "categoryZh": "旅游与文旅基建"
+    },
+    {
+      "id": "marine_life_deck",
+      "nameZh": "建设海洋生态观景台",
+      "detailZh": "在 Centralia 修建海洋生物观景平台",
+      "category": "tourism",
+      "categoryZh": "旅游与文旅基建"
+    },
+    {
+      "id": "heritage_walking_tour",
+      "nameZh": "开发历史文化徒步游",
+      "detailZh": "在 Haacklee 规划地方历史文化徒步路线",
+      "category": "tourism",
+      "categoryZh": "旅游与文旅基建"
+    },
+    {
+      "id": "waterfront_market",
+      "nameZh": "新建海滨特色集市",
+      "detailZh": "在 Haacklee 设立海滨商业与游客集市",
+      "category": "tourism",
+      "categoryZh": "旅游与文旅基建"
+    },
+    {
+      "id": "concert",
+      "nameZh": "筹办社区露天音乐会",
+      "detailZh": "策划吸引游客与居民参与的音乐演出活动",
+      "category": "tourism",
+      "categoryZh": "旅游与文旅基建"
+    },
+    {
+      "id": "seafood_festival",
+      "nameZh": "举办年度海鲜文化节",
+      "detailZh": "在 Paackland 举办海鲜节（兼顾旅游餐饮与小型渔船销路）",
+      "category": "dual",
+      "categoryZh": "渔旅双赢活动"
+    },
+    {
+      "id": "affordable_housing",
+      "nameZh": "建设渔业工人保障房",
+      "detailZh": "为渔业蓝领提供平价住房（与旅游短租民宿争夺房源）",
+      "category": "fishing",
+      "categoryZh": "渔业与船只基建"
+    },
+    {
+      "id": "new_crane_lomark",
+      "nameZh": "购置大型港口起重机",
+      "detailZh": "拨款为 Lomark 港添置服务大型渔货船的起重机",
+      "category": "fishing",
+      "categoryZh": "渔业与船只基建"
+    },
+    {
+      "id": "fish_vacuum",
+      "nameZh": "引进吸鱼卸货设备",
+      "detailZh": "采购新型渔获吸泵以提升大小渔船卸货效率",
+      "category": "fishing",
+      "categoryZh": "渔业与船只基建"
+    },
+    {
+      "id": "low_volume_crane",
+      "nameZh": "增设小型渔船卸货吊机",
+      "detailZh": "在 Haacklee 增设小吨位吊机（服务个体小渔船，亦具海港观光感）",
+      "category": "fishing",
+      "categoryZh": "渔业与船只基建"
+    },
+    {
+      "id": "deep_fishing_dock",
+      "nameZh": "商业渔港深水维护",
+      "detailZh": "对 Himark 商业渔港开展深水疏浚维护（9 条记录均未登记态度）",
+      "category": "fishing",
+      "categoryZh": "渔业与船只基建"
+    },
+    {
+      "id": "renaming_park_himark",
+      "nameZh": "更改城市公园名称",
+      "detailZh": "对 Himark 市内一处公园重新命名",
+      "category": "ceremonial",
+      "categoryZh": "立碑改名仪式事务"
+    },
+    {
+      "id": "name_harbor_area",
+      "nameZh": "为风景港区正式命名",
+      "detailZh": "为 Port Grove 风景海港区拟定官方名称",
+      "category": "ceremonial",
+      "categoryZh": "立碑改名仪式事务"
+    },
+    {
+      "id": "statue_john_smoth",
+      "nameZh": "竖立历史人物纪念雕像",
+      "detailZh": "在 Port Grove 竖立纪念 John Smoth 的雕像",
+      "category": "ceremonial",
+      "categoryZh": "立碑改名仪式事务"
+    },
+    {
+      "id": "name_inspection_office",
+      "nameZh": "为港口检查办命名",
+      "detailZh": "为 Lomark 港务检查办公室挂牌命名",
+      "category": "ceremonial",
+      "categoryZh": "立碑改名仪式事务"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "Industrial Shipping",
+      "nameZh": "工业航运集团",
+      "sector": "fishing",
+      "sectorZh": "航运与大型船只"
+    },
+    {
+      "id": "High Seas Fishing Inc.",
+      "nameZh": "远洋渔业公司",
+      "sector": "fishing",
+      "sectorZh": "商业捕捞"
+    },
+    {
+      "id": "Bay Harvest Corporation",
+      "nameZh": "海湾捕捞集团",
+      "sector": "fishing",
+      "sectorZh": "商业捕捞"
+    },
+    {
+      "id": "Builders Association",
+      "nameZh": "建筑商协会",
+      "sector": "fishing",
+      "sectorZh": "工程与保障房建设"
+    },
+    {
+      "id": "Paackland Container Inc.",
+      "nameZh": "帕克兰集装箱公司",
+      "sector": "fishing",
+      "sectorZh": "港口货运"
+    },
+    {
+      "id": "Daughters of Port Grove",
+      "nameZh": "港林市民传统协会",
+      "sector": "tourism",
+      "sectorZh": "地方历史与文旅"
+    },
+    {
+      "id": "Tours Central Ticketing",
+      "nameZh": "旅游中央票务公司",
+      "sector": "tourism",
+      "sectorZh": "观光票务"
+    },
+    {
+      "id": "Saltwater Serenades",
+      "nameZh": "海风乐团演艺公司",
+      "sector": "tourism",
+      "sectorZh": "文旅演出"
+    },
+    {
+      "id": "Harbor Odyssey Tours",
+      "nameZh": "海港奥德赛游船公司",
+      "sector": "tourism",
+      "sectorZh": "海上观光"
+    },
+    {
+      "id": "PTA",
+      "nameZh": "家校联合会（PTA）",
+      "sector": "civic",
+      "sectorZh": "社区教育公益"
+    }
+  ],
+  "items": [
+    {
+      "id": "expanding_tourist_wharf_Meeting_7_Initial_Views_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "expanding_tourist_wharf_Meeting_7_Initial_Views_Discussion",
+      "longTitle": "Discuss and share initial views on expanding the tourist wharf/infrastructure",
+      "planType": null,
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": null,
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "expanding_tourist_wharf_Meeting_8_Expand_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "expanding_tourist_wharf_Meeting_8_Expand_Ideas_Discussion",
+      "longTitle": "Expand on views and ideas discussed in the previous meeting",
+      "planType": null,
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": null,
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "expanding_tourist_wharf_Meeting_9_Start_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "expanding_tourist_wharf_Meeting_9_Start_Report_Discussion",
+      "longTitle": "Get a formal cost impact & environment report started",
+      "planType": null,
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "expanding_tourist_wharf_Meeting_9_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "expanding_tourist_wharf_Meeting_9_Report",
+      "longTitle": "Get a formal cost impact & environment report",
+      "planType": "Report",
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "Completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "expanding_tourist_wharf_Meeting_10_Report_Update_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "expanding_tourist_wharf_Meeting_10_Report_Update_Discussion",
+      "longTitle": "Update on formal cost impact & environment report",
+      "planType": null,
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "in_progress",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "expanding_tourist_wharf_Meeting_11_Report_Update_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "expanding_tourist_wharf_Meeting_11_Report_Update_Discussion",
+      "longTitle": "Update on formal cost impact & environment report",
+      "planType": null,
+      "topicId": "expanding_tourist_wharf",
+      "meetingId": "Meeting_11",
+      "meetingLabel": "Meeting 11",
+      "meetingOrder": 11,
+      "status": "Completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "statue_john_smoth_Meeting_8_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "statue_john_smoth_Meeting_8_Proposal_Discussion",
+      "longTitle": "Present proposal for the statue to honor John Smoth",
+      "planType": null,
+      "topicId": "statue_john_smoth",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "introduced",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "statue_john_smoth_Meeting_8_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "statue_john_smoth_Meeting_8_Proposal",
+      "longTitle": "Present proposal for the statue to honor John Smoth",
+      "planType": "proposal",
+      "topicId": "statue_john_smoth",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "introduced",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "statue_john_smoth_Travel_The_Bait_Stich_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "statue_john_smoth_Travel_The_Bait_Stich_Discussion",
+      "longTitle": "Discuss travel plans to The Bait & Stich for feedback gathering",
+      "planType": null,
+      "topicId": "statue_john_smoth",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "introduced",
+      "placeIds": [
+        "2519420987"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "statue_john_smoth_Travel_The_Bait_Stich",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "statue_john_smoth_Travel_The_Bait_Stich",
+      "longTitle": "Travel to The Bait & Stich",
+      "planType": "Travel",
+      "topicId": "statue_john_smoth",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "completed",
+      "placeIds": [
+        "2519420987"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_2_Importance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "deep_fishing_dock_Meeting_2_Importance_Discussion",
+      "longTitle": "Discuss the importance of maintenance and allocate initial budget",
+      "planType": null,
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_2",
+      "meetingLabel": "Meeting 2",
+      "meetingOrder": 2,
+      "status": null,
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_3_Maintenance_Plan_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "deep_fishing_dock_Meeting_3_Maintenance_Plan_Discussion",
+      "longTitle": "Discuss maintenance plan and designate travel representatives",
+      "planType": null,
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_3_Maintenance_Plan",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "deep_fishing_dock_Meeting_3_Maintenance_Plan",
+      "longTitle": "Discuss maintenance plan and designate travel representatives",
+      "planType": "proposal",
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_4_Findings_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "deep_fishing_dock_Meeting_4_Findings_Report_Discussion",
+      "longTitle": "Report on findings from dock visit",
+      "planType": null,
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_4_Findings_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "deep_fishing_dock_Meeting_4_Findings_Report",
+      "longTitle": "Report on findings from dock visit",
+      "planType": "report",
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_4_Recommendation_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "deep_fishing_dock_Meeting_4_Recommendation_Discussion",
+      "longTitle": "Provide recommendation based on visit feedback",
+      "planType": null,
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "deep_fishing_dock_Meeting_4_Recommendation",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "deep_fishing_dock_Meeting_4_Recommendation",
+      "longTitle": "Provide recommendation based on visit feedback",
+      "planType": "take action",
+      "topicId": "deep_fishing_dock",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_4_Cost_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "new_crane_lomark_Meeting_4_Cost_Analysis_Discussion",
+      "longTitle": "Present cost analysis for the new crane",
+      "planType": null,
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_4_Cost_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "new_crane_lomark_Meeting_4_Cost_Analysis",
+      "longTitle": "Present cost analysis for the new crane",
+      "planType": "presentation",
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_5_Cost_Impact_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "new_crane_lomark_Meeting_5_Cost_Impact_Report_Discussion",
+      "longTitle": "Get a formal cost impact & environment report started",
+      "planType": null,
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_5",
+      "meetingLabel": "Meeting 5",
+      "meetingOrder": 5,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_5_Cost_Impact_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "new_crane_lomark_Meeting_5_Cost_Impact_Report",
+      "longTitle": "Get a formal cost impact & environment report",
+      "planType": "report",
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_5",
+      "meetingLabel": "Meeting 5",
+      "meetingOrder": 5,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_8_Share_Findings_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "new_crane_lomark_Meeting_8_Share_Findings_Discussion",
+      "longTitle": "Share findings and plan next steps",
+      "planType": null,
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "new_crane_lomark_Meeting_8_Share_Findings",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "new_crane_lomark_Meeting_8_Share_Findings",
+      "longTitle": "Share findings and plan next steps",
+      "planType": "report",
+      "topicId": "new_crane_lomark",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_1_Introduction_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "fish_vacuum_Meeting_1_Introduction_Discussion",
+      "longTitle": "General Introduction to what a fish vacuum is",
+      "planType": null,
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_1",
+      "meetingLabel": "Meeting 1",
+      "meetingOrder": 1,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_1_Introduction",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "fish_vacuum_Meeting_1_Introduction",
+      "longTitle": "General Introduction to what a fish vacuum is",
+      "planType": "presentation",
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_1",
+      "meetingLabel": "Meeting 1",
+      "meetingOrder": 1,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis_Discussion",
+      "longTitle": "Provide cost-benefit analysis of implementing a fish vacuum",
+      "planType": null,
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_2",
+      "meetingLabel": "Meeting 2",
+      "meetingOrder": 2,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis",
+      "longTitle": "Provide cost-benefit analysis of implementing a fish vacuum",
+      "planType": "proposal",
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_2",
+      "meetingLabel": "Meeting 2",
+      "meetingOrder": 2,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_3_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "fish_vacuum_Meeting_3_Report_Discussion",
+      "longTitle": "Provide report on cost-benefit analysis",
+      "planType": null,
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "fish_vacuum_Meeting_3_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "fish_vacuum_Meeting_3_Report",
+      "longTitle": "Provide report on cost-benefit analysis",
+      "planType": "report",
+      "topicId": "fish_vacuum",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Meeting_3_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "low_volume_crane_Meeting_3_Proposal_Discussion",
+      "longTitle": "Discuss potential benefits of low-volume unload crane",
+      "planType": null,
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Meeting_3_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "low_volume_crane_Meeting_3_Proposal",
+      "longTitle": "Discuss potential benefits of low-volume unload crane",
+      "planType": "proposal",
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_3",
+      "meetingLabel": "Meeting 3",
+      "meetingOrder": 3,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Travel_Harbor_Route_Solutions_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "low_volume_crane_Travel_Harbor_Route_Solutions_Discussion",
+      "longTitle": "Discuss travel plans to Harbor Route Solutions in Haacklee",
+      "planType": null,
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_5",
+      "meetingLabel": "Meeting 5",
+      "meetingOrder": 5,
+      "status": "planned",
+      "placeIds": [
+        "35889363"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Travel_Harbor_Route_Solutions",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "low_volume_crane_Travel_Harbor_Route_Solutions",
+      "longTitle": "Travel to Harbor Route Solutions in Haacklee",
+      "planType": "Travel",
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_5",
+      "meetingLabel": "Meeting 5",
+      "meetingOrder": 5,
+      "status": "completed",
+      "placeIds": [
+        "35889363"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Travel_Harbor_Route_Solutions_Completed_Discussion_Crane",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "low_volume_crane_Travel_Harbor_Route_Solutions_Completed_Discussion_Crane",
+      "longTitle": "Discuss the completed travel plans to Harbor Route Solutions in Haacklee",
+      "planType": null,
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "completed",
+      "placeIds": [
+        "35889363"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Meeting_8_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "low_volume_crane_Meeting_8_Report_Discussion",
+      "longTitle": "Report on travel and submit letter of support for low-volume unload crane",
+      "planType": null,
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "low_volume_crane_Meeting_8_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "low_volume_crane_Meeting_8_Report",
+      "longTitle": "Report on travel and submit letter of support for low-volume unload crane",
+      "planType": "report",
+      "topicId": "low_volume_crane",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_6_Sites_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Meeting_6_Sites_Proposal_Discussion",
+      "longTitle": "Discuss potential sites for affordable housing",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_6",
+      "meetingLabel": "Meeting 6",
+      "meetingOrder": 6,
+      "status": "in_progress",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_6_Sites_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Meeting_6_Sites_Proposal",
+      "longTitle": "Discuss potential sites for affordable housing",
+      "planType": "proposal",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_6",
+      "meetingLabel": "Meeting 6",
+      "meetingOrder": 6,
+      "status": "in_progress",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Travel_Waveside_Townhomes",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Travel_Waveside_Townhomes",
+      "longTitle": "Travel to Waveside Townhomes in Lomark",
+      "planType": "Travel",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [
+        "48468290"
+      ],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_7_Debate_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Meeting_7_Debate_Discussion",
+      "longTitle": "Debate the conflict with short-term rentals",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_7_Debate",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Meeting_7_Debate",
+      "longTitle": "Debate the conflict with short-term rentals",
+      "planType": "feedback",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Travel_Waveside_Townhomes_Completed_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Travel_Waveside_Townhomes_Completed_Discussion",
+      "longTitle": "Discuss the completed travel plans to Waveside Townhomes in Lomark",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "completed",
+      "placeIds": [
+        "48468290"
+      ],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_8_Gather_Feedback_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Meeting_8_Gather_Feedback_Discussion",
+      "longTitle": "Gather community feedback on housing needs",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_8_Feedback",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Meeting_8_Feedback",
+      "longTitle": "Gather community feedback on housing needs",
+      "planType": "feedback",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Travel_Tidewater_Flats_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Travel_Tidewater_Flats_Discussion",
+      "longTitle": "Discuss travel plans to Tidewater Flats in Lomark",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [
+        "48480127"
+      ],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Travel_Tidewater_Flats",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Travel_Tidewater_Flats",
+      "longTitle": "Travel to Tidewater Flats in Lomark",
+      "planType": "Travel",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "completed",
+      "placeIds": [
+        "48480127"
+      ],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_9_Invite_Developers_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Meeting_9_Invite_Developers_Discussion",
+      "longTitle": "Invite housing developers",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_9_Invite_Developers",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Meeting_9_Invite_Developers",
+      "longTitle": "Invite housing developers",
+      "planType": "feedback",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Travel_Tidewater_Flats_Completed_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Travel_Tidewater_Flats_Completed_Discussion",
+      "longTitle": "Discuss the completed travel plans to Tidewater Flats in Lomark",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "completed",
+      "placeIds": [
+        "48480127"
+      ],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_10_Travel_Findings_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "affordable_housing_Meeting_10_Travel_Findings_Discussion",
+      "longTitle": "Report on travel findings and draft housing proposal suggestion",
+      "planType": null,
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "affordable_housing_Meeting_10_Housing_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "affordable_housing_Meeting_10_Housing_Proposal",
+      "longTitle": "Report on travel findings and draft housing proposal suggestion",
+      "planType": "proposal",
+      "topicId": "affordable_housing",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "renaming_park_himark_Meeting_4_Name_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "renaming_park_himark_Meeting_4_Name_Ideas_Discussion",
+      "longTitle": "Gather ideas for new name for the park",
+      "planType": null,
+      "topicId": "renaming_park_himark",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "renaming_park_himark_Meeting_4_Name_Ideas",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "renaming_park_himark_Meeting_4_Name_Ideas",
+      "longTitle": "Gather ideas for new name for the park",
+      "planType": "proposal",
+      "topicId": "renaming_park_himark",
+      "meetingId": "Meeting_4",
+      "meetingLabel": "Meeting 4",
+      "meetingOrder": 4,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_harbor_area_Meeting_10_Historical_Significance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "name_harbor_area_Meeting_10_Historical_Significance_Discussion",
+      "longTitle": "Provide historical significance for naming the customs office",
+      "planType": null,
+      "topicId": "name_harbor_area",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_harbor_area_Meeting_10_Historical_Significance",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "name_harbor_area_Meeting_10_Historical_Significance",
+      "longTitle": "Provide historical significance for naming the customs office",
+      "planType": "presentation",
+      "topicId": "name_harbor_area",
+      "meetingId": "Meeting_10",
+      "meetingLabel": "Meeting 10",
+      "meetingOrder": 10,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_harbor_area_Meeting_12_Public_Opinion_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "name_harbor_area_Meeting_12_Public_Opinion_Discussion",
+      "longTitle": "Gather public opinion on name choices and plan the dedication event",
+      "planType": null,
+      "topicId": "name_harbor_area",
+      "meetingId": "Meeting_12",
+      "meetingLabel": "Meeting 12",
+      "meetingOrder": 12,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_harbor_area_Meeting_12_Public_Opinion",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "name_harbor_area_Meeting_12_Public_Opinion",
+      "longTitle": "Gather public opinion on name choices and plan the dedication event",
+      "planType": "proposal",
+      "topicId": "name_harbor_area",
+      "meetingId": "Meeting_12",
+      "meetingLabel": "Meeting 12",
+      "meetingOrder": 12,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_inspection_office_Meeting_8_Importance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "name_inspection_office_Meeting_8_Importance_Discussion",
+      "longTitle": "Discuss the importance of naming the inspection office",
+      "planType": null,
+      "topicId": "name_inspection_office",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "in_progress",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_inspection_office_Meeting_8_Importance",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "name_inspection_office_Meeting_8_Importance",
+      "longTitle": "Discuss the importance of naming the inspection office",
+      "planType": "presentation",
+      "topicId": "name_inspection_office",
+      "meetingId": "Meeting_8",
+      "meetingLabel": "Meeting 8",
+      "meetingOrder": 8,
+      "status": "in_progress",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_inspection_office_Meeting_9_Community_Vote_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "name_inspection_office_Meeting_9_Community_Vote_Discussion",
+      "longTitle": "Organize a community vote on the name",
+      "planType": null,
+      "topicId": "name_inspection_office",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "name_inspection_office_Meeting_9_Community_Vote",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "name_inspection_office_Meeting_9_Community_Vote",
+      "longTitle": "Organize a community vote on the name",
+      "planType": "feedback",
+      "topicId": "name_inspection_office",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "marine_life_deck_Meeting_12_Environmental_Impact_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "marine_life_deck_Meeting_12_Environmental_Impact_Report_Discussion",
+      "longTitle": "Present findings from the environmental impact study",
+      "planType": null,
+      "topicId": "marine_life_deck",
+      "meetingId": "Meeting_12",
+      "meetingLabel": "Meeting 12",
+      "meetingOrder": 12,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "marine_life_deck_Meeting_12_Environmental_Impact_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "marine_life_deck_Meeting_12_Environmental_Impact_Report",
+      "longTitle": "Present findings from the environmental impact study",
+      "planType": "Report",
+      "topicId": "marine_life_deck",
+      "meetingId": "Meeting_12",
+      "meetingLabel": "Meeting 12",
+      "meetingOrder": 12,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "heritage_walking_tour_Meeting_7_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "heritage_walking_tour_Meeting_7_Discussion",
+      "longTitle": "Discuss and outline the proposed heritage walking tour route and main landmarks",
+      "planType": null,
+      "topicId": "heritage_walking_tour",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "heritage_walking_tour_Meeting_7_Outline",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "heritage_walking_tour_Meeting_7_Outline",
+      "longTitle": "Discuss and outline the proposed heritage walking tour route and main landmarks",
+      "planType": "Discussion",
+      "topicId": "heritage_walking_tour",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "waterfront_market_Meeting_7_Benefits_Feasibility",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "waterfront_market_Meeting_7_Benefits_Feasibility",
+      "longTitle": "Discuss the benefits and feasibility of establishing a waterfront market",
+      "planType": "Discussion",
+      "topicId": "waterfront_market",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "waterfront_market_Meeting_9_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "waterfront_market_Meeting_9_Report_Discussion",
+      "longTitle": "Plan a detailed plan for the market, including layout and vendor requirements",
+      "planType": null,
+      "topicId": "waterfront_market",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "waterfront_market_Meeting_9_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "waterfront_market_Meeting_9_Report",
+      "longTitle": "Plan a detailed plan for the market, including layout and vendor requirements",
+      "planType": "Report",
+      "topicId": "waterfront_market",
+      "meetingId": "Meeting_9",
+      "meetingLabel": "Meeting 9",
+      "meetingOrder": 9,
+      "status": "planned",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "concert_Meeting_7_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "concert_Meeting_7_Discussion",
+      "longTitle": "Discuss any issues with concert. Discuss needs to get community feedback on concerns",
+      "planType": null,
+      "topicId": "concert",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "concert_Meeting_7_Concert_Issues",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "concert_Meeting_7_Concert_Issues",
+      "longTitle": "Discuss any issues with concert. Discuss needs to get community feedback on concerns",
+      "planType": "Discussion",
+      "topicId": "concert",
+      "meetingId": "Meeting_7",
+      "meetingLabel": "Meeting 7",
+      "meetingOrder": 7,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "concert_Meeting_16_Road_Closures_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "shortTitle": "concert_Meeting_16_Road_Closures_Discussion",
+      "longTitle": "Status of road closures and traffic issues for concert",
+      "planType": null,
+      "topicId": "concert",
+      "meetingId": "Meeting_16",
+      "meetingLabel": "Meeting 16",
+      "meetingOrder": 16,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "concert_Meeting_16_Road_Closures",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "shortTitle": "concert_Meeting_16_Road_Closures",
+      "longTitle": "Status of road closures and traffic issues for concert",
+      "planType": "Report",
+      "topicId": "concert",
+      "meetingId": "Meeting_16",
+      "meetingLabel": "Meeting 16",
+      "meetingOrder": 16,
+      "status": "completed",
+      "placeIds": [],
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    }
+  ],
+  "participations": [
+    {
+      "id": "part_176",
+      "itemId": "expanding_tourist_wharf_Meeting_7_Initial_Views_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss and share initial views on expanding the tourist wharf/infrastructure",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Tours Central Ticketing",
+      "rawActorId": "Tours Central Ticketing",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "More tourism so more tickets sold.",
+      "reasonZh": "游客越多，观光门票就能卖得越多。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_177",
+      "itemId": "expanding_tourist_wharf_Meeting_7_Initial_Views_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss and share initial views on expanding the tourist wharf/infrastructure",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Paackland Container Inc.",
+      "rawActorId": "Paackland Container Inc.",
+      "actorType": "organization",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Tourism is a competitor for the same resources.",
+      "reasonZh": "旅游业正在跟渔业争抢同一笔公共资源与空间。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_178",
+      "itemId": "expanding_tourist_wharf_Meeting_7_Initial_Views_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss and share initial views on expanding the tourist wharf/infrastructure",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seems like headache, but if other people are willing to do the work.",
+      "reasonZh": "觉得这事挺让人头疼，但如果别人愿意去张罗也行。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_187",
+      "itemId": "expanding_tourist_wharf_Meeting_8_Expand_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Expand on views and ideas discussed in the previous meeting",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Tours Central Ticketing",
+      "rawActorId": "Tours Central Ticketing",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "More tourism so more tickets sold.",
+      "reasonZh": "游客越多，观光门票就能卖得越多。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_188",
+      "itemId": "expanding_tourist_wharf_Meeting_8_Expand_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Expand on views and ideas discussed in the previous meeting",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Paackland Container Inc.",
+      "rawActorId": "Paackland Container Inc.",
+      "actorType": "organization",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Tourism is a competitor for the same resources.",
+      "reasonZh": "旅游业正在跟渔业争抢同一笔公共资源与空间。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_189",
+      "itemId": "expanding_tourist_wharf_Meeting_8_Expand_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Expand on views and ideas discussed in the previous meeting",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seems like headache, but if other people are willing to do the work.",
+      "reasonZh": "觉得这事挺让人头疼，但如果别人愿意去张罗也行。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_196",
+      "itemId": "expanding_tourist_wharf_Meeting_9_Start_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Get a formal cost impact & environment report started",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seen as prioritizing tourism over fishing-related infrastructure.",
+      "reasonZh": "认为这是在把旅游业凌驾于急需维护的渔业基础设施之上。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_197",
+      "itemId": "expanding_tourist_wharf_Meeting_9_Start_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Get a formal cost impact & environment report started",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seems like headache, but if other people are willing to do the work.",
+      "reasonZh": "觉得这事挺让人头疼，但如果别人愿意去张罗也行。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_199",
+      "itemId": "expanding_tourist_wharf_Meeting_9_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Get a formal cost impact & environment report",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seen as prioritizing tourism over fishing-related infrastructure.",
+      "reasonZh": "认为这是在把旅游业凌驾于急需维护的渔业基础设施之上。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_200",
+      "itemId": "expanding_tourist_wharf_Meeting_9_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Get a formal cost impact & environment report",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seems like headache, but if other people are willing to do the work.",
+      "reasonZh": "觉得这事挺让人头疼，但如果别人愿意去张罗也行。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_203",
+      "itemId": "expanding_tourist_wharf_Meeting_10_Report_Update_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Update on formal cost impact & environment report",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seen as prioritizing tourism over fishing-related infrastructure.",
+      "reasonZh": "认为这是在把旅游业凌驾于急需维护的渔业基础设施之上。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_206",
+      "itemId": "expanding_tourist_wharf_Meeting_11_Report_Update_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Update on formal cost impact & environment report",
+      "meetingId": "Meeting_11",
+      "meetingOrder": 11,
+      "topicId": "expanding_tourist_wharf",
+      "topicNameZh": "扩建旅游码头设施",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Seen as prioritizing tourism over fishing-related infrastructure.",
+      "reasonZh": "认为这是在把旅游业凌驾于急需维护的渔业基础设施之上。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_209",
+      "itemId": "statue_john_smoth_Meeting_8_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Present proposal for the statue to honor John Smoth",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "statue_john_smoth",
+      "topicNameZh": "竖立历史人物纪念雕像",
+      "topicCategory": "ceremonial",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [],
+      "reasonEn": "Historical recognition aligns with tourism interests.",
+      "reasonZh": "历史纪念项目契合当地旅游业宣传利益。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_212",
+      "itemId": "statue_john_smoth_Meeting_8_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Present proposal for the statue to honor John Smoth",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "statue_john_smoth",
+      "topicNameZh": "竖立历史人物纪念雕像",
+      "topicCategory": "ceremonial",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [],
+      "reasonEn": "Historical recognition aligns with tourism interests.",
+      "reasonZh": "历史纪念项目契合当地旅游业宣传利益。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_216",
+      "itemId": "statue_john_smoth_Travel_The_Bait_Stich_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss travel plans to The Bait & Stich for feedback gathering",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "statue_john_smoth",
+      "topicNameZh": "竖立历史人物纪念雕像",
+      "topicCategory": "ceremonial",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.2,
+      "stance": "support",
+      "industries": [],
+      "reasonEn": "Appreciates historical recognition but sees limited practical benefit.",
+      "reasonZh": "认可历史纪念意义，但觉得实际作用有限。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_220",
+      "itemId": "statue_john_smoth_Travel_The_Bait_Stich",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Travel to The Bait & Stich",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "statue_john_smoth",
+      "topicNameZh": "竖立历史人物纪念雕像",
+      "topicCategory": "ceremonial",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.2,
+      "stance": "support",
+      "industries": [],
+      "reasonEn": "Appreciates historical recognition but sees limited practical benefit.",
+      "reasonZh": "认可历史纪念意义，但觉得实际作用有限。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_236",
+      "itemId": "deep_fishing_dock_Meeting_2_Importance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the importance of maintenance and allocate initial budget",
+      "meetingId": "Meeting_2",
+      "meetingOrder": 2,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_237",
+      "itemId": "deep_fishing_dock_Meeting_2_Importance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the importance of maintenance and allocate initial budget",
+      "meetingId": "Meeting_2",
+      "meetingOrder": 2,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Tours Central Ticketing",
+      "rawActorId": "Tours Central Ticketing",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_247",
+      "itemId": "deep_fishing_dock_Meeting_3_Maintenance_Plan_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss maintenance plan and designate travel representatives",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_248",
+      "itemId": "deep_fishing_dock_Meeting_3_Maintenance_Plan_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss maintenance plan and designate travel representatives",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_250",
+      "itemId": "deep_fishing_dock_Meeting_3_Maintenance_Plan",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss maintenance plan and designate travel representatives",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_251",
+      "itemId": "deep_fishing_dock_Meeting_3_Maintenance_Plan",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss maintenance plan and designate travel representatives",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_258",
+      "itemId": "deep_fishing_dock_Meeting_4_Findings_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Report on findings from dock visit",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_259",
+      "itemId": "deep_fishing_dock_Meeting_4_Findings_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Report on findings from dock visit",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_261",
+      "itemId": "deep_fishing_dock_Meeting_4_Findings_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Report on findings from dock visit",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_262",
+      "itemId": "deep_fishing_dock_Meeting_4_Findings_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Report on findings from dock visit",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_265",
+      "itemId": "deep_fishing_dock_Meeting_4_Recommendation_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Provide recommendation based on visit feedback",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_267",
+      "itemId": "deep_fishing_dock_Meeting_4_Recommendation",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Provide recommendation based on visit feedback",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "deep_fishing_dock",
+      "topicNameZh": "商业渔港深水维护",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": null,
+      "stance": "unrecorded",
+      "industries": [],
+      "reasonEn": "",
+      "reasonZh": "",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_270",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits large vessel operations, which are essential for the organization.",
+      "reasonZh": "主要利好大型作业船只，而这正是该机构的核心业务命脉。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_271",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Tours Central Ticketing",
+      "rawActorId": "Tours Central Ticketing",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits fishing operations, not tourism.",
+      "reasonZh": "主要让渔业作业受益，对旅游业没什么帮助。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_272",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Saltwater Serenades",
+      "rawActorId": "Saltwater Serenades",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits fishing operations, not tourism.",
+      "reasonZh": "主要让渔业作业受益，对旅游业没什么帮助。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_274",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits large vessel operations, which are essential for the organization.",
+      "reasonZh": "主要利好大型作业船只，而这正是该机构的核心业务命脉。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_275",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Tours Central Ticketing",
+      "rawActorId": "Tours Central Ticketing",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits fishing operations, not tourism.",
+      "reasonZh": "主要让渔业作业受益，对旅游业没什么帮助。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_276",
+      "itemId": "new_crane_lomark_Meeting_4_Cost_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Present cost analysis for the new crane",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Saltwater Serenades",
+      "rawActorId": "Saltwater Serenades",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Primarily benefits fishing operations, not tourism.",
+      "reasonZh": "主要让渔业作业受益，对旅游业没什么帮助。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_286",
+      "itemId": "new_crane_lomark_Meeting_5_Cost_Impact_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Get a formal cost impact & environment report started",
+      "meetingId": "Meeting_5",
+      "meetingOrder": 5,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Essential for improving efficiency in fishing operations.",
+      "reasonZh": "对提升商业渔业装卸作业效率至关重要。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_288",
+      "itemId": "new_crane_lomark_Meeting_5_Cost_Impact_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Get a formal cost impact & environment report",
+      "meetingId": "Meeting_5",
+      "meetingOrder": 5,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Essential for improving efficiency in fishing operations.",
+      "reasonZh": "对提升商业渔业装卸作业效率至关重要。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_295",
+      "itemId": "new_crane_lomark_Meeting_8_Share_Findings_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Share findings and plan next steps",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Essential for improving efficiency in fishing operations.",
+      "reasonZh": "对提升商业渔业装卸作业效率至关重要。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_297",
+      "itemId": "new_crane_lomark_Meeting_8_Share_Findings",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Share findings and plan next steps",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "new_crane_lomark",
+      "topicNameZh": "购置大型港口起重机",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Essential for improving efficiency in fishing operations.",
+      "reasonZh": "对提升商业渔业装卸作业效率至关重要。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_300",
+      "itemId": "fish_vacuum_Meeting_1_Introduction_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "General Introduction to what a fish vacuum is",
+      "meetingId": "Meeting_1",
+      "meetingOrder": 1,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Useful for fishing operations but may have environmental concerns.",
+      "reasonZh": "对渔业卸货很有用，但可能伴随一定环境隐忧。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_301",
+      "itemId": "fish_vacuum_Meeting_1_Introduction_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "General Introduction to what a fish vacuum is",
+      "meetingId": "Meeting_1",
+      "meetingOrder": 1,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Small vessels are the backbone of the company, and this improves operations.",
+      "reasonZh": "小型渔船是公司的业务支柱，这项设施能直接改善日常运转。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_304",
+      "itemId": "fish_vacuum_Meeting_1_Introduction",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "General Introduction to what a fish vacuum is",
+      "meetingId": "Meeting_1",
+      "meetingOrder": 1,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Balanced view on new technology applications.",
+      "reasonZh": "对引入新技术设备持中立平衡态度。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_305",
+      "itemId": "fish_vacuum_Meeting_1_Introduction",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "General Introduction to what a fish vacuum is",
+      "meetingId": "Meeting_1",
+      "meetingOrder": 1,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Small vessels are the backbone of the company, and this improves operations.",
+      "reasonZh": "小型渔船是公司的业务支柱，这项设施能直接改善日常运转。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_316",
+      "itemId": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Provide cost-benefit analysis of implementing a fish vacuum",
+      "meetingId": "Meeting_2",
+      "meetingOrder": 2,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Small vessels are the backbone of the company, and this improves operations.",
+      "reasonZh": "小型渔船是公司的业务支柱，这项设施能直接改善日常运转。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_318",
+      "itemId": "fish_vacuum_Meeting_2_Cost_Benefit_Analysis",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Provide cost-benefit analysis of implementing a fish vacuum",
+      "meetingId": "Meeting_2",
+      "meetingOrder": 2,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Small vessels are the backbone of the company, and this improves operations.",
+      "reasonZh": "小型渔船是公司的业务支柱，这项设施能直接改善日常运转。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_325",
+      "itemId": "fish_vacuum_Meeting_3_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Provide report on cost-benefit analysis",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Useful for fishing operations but may have environmental concerns.",
+      "reasonZh": "对渔业卸货很有用，但可能伴随一定环境隐忧。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_327",
+      "itemId": "fish_vacuum_Meeting_3_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Provide report on cost-benefit analysis",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "fish_vacuum",
+      "topicNameZh": "引进吸鱼卸货设备",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "large vessel"
+      ],
+      "reasonEn": "Useful for fishing operations but may have environmental concerns.",
+      "reasonZh": "对渔业卸货很有用，但可能伴随一定环境隐忧。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_330",
+      "itemId": "low_volume_crane_Meeting_3_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss potential benefits of low-volume unload crane",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Beneficial for small time fishers, who he feels are often overlooked",
+      "reasonZh": "有利于个体小渔民——他觉得这群人平时总被委员会忽视。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_332",
+      "itemId": "low_volume_crane_Meeting_3_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss potential benefits of low-volume unload crane",
+      "meetingId": "Meeting_3",
+      "meetingOrder": 3,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Beneficial for small time fishers, who he feels are often overlooked",
+      "reasonZh": "有利于个体小渔民——他觉得这群人平时总被委员会忽视。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_335",
+      "itemId": "low_volume_crane_Travel_Harbor_Route_Solutions_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss travel plans to Harbor Route Solutions in Haacklee",
+      "meetingId": "Meeting_5",
+      "meetingOrder": 5,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Recognizes the crane's benefit to small-scale operations.",
+      "reasonZh": "认可小型吊机对小规模渔船作业的便利作用。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_339",
+      "itemId": "low_volume_crane_Travel_Harbor_Route_Solutions",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Travel to Harbor Route Solutions in Haacklee",
+      "meetingId": "Meeting_5",
+      "meetingOrder": 5,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Recognizes the crane's benefit to small-scale operations.",
+      "reasonZh": "认可小型吊机对小规模渔船作业的便利作用。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_342",
+      "itemId": "low_volume_crane_Travel_Harbor_Route_Solutions_Completed_Discussion_Crane",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the completed travel plans to Harbor Route Solutions in Haacklee",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Recognizes the crane's benefit to small-scale operations.",
+      "reasonZh": "认可小型吊机对小规模渔船作业的便利作用。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_360",
+      "itemId": "low_volume_crane_Meeting_8_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Report on travel and submit letter of support for low-volume unload crane",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Recognizes the crane's benefit to small-scale operations.",
+      "reasonZh": "认可小型吊机对小规模渔船作业的便利作用。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_362",
+      "itemId": "low_volume_crane_Meeting_8_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Report on travel and submit letter of support for low-volume unload crane",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "low_volume_crane",
+      "topicNameZh": "增设小型渔船卸货吊机",
+      "topicCategory": "fishing",
+      "actorId": "Seal",
+      "rawActorId": "Seal",
+      "actorType": "person",
+      "sentiment": 0.1,
+      "stance": "support",
+      "industries": [
+        "small vessel"
+      ],
+      "reasonEn": "Recognizes the crane's benefit to small-scale operations.",
+      "reasonZh": "认可小型吊机对小规模渔船作业的便利作用。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_373",
+      "itemId": "affordable_housing_Meeting_6_Sites_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss potential sites for affordable housing",
+      "meetingId": "Meeting_6",
+      "meetingOrder": 6,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Builders Association",
+      "rawActorId": "Builders Association",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_374",
+      "itemId": "affordable_housing_Meeting_6_Sites_Proposal_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss potential sites for affordable housing",
+      "meetingId": "Meeting_6",
+      "meetingOrder": 6,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Saltwater Serenades",
+      "rawActorId": "Saltwater Serenades",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Conflicts with tourism-focused short-term rentals.",
+      "reasonZh": "与面向游客的短租民宿利益发生直接冲突。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_376",
+      "itemId": "affordable_housing_Meeting_6_Sites_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss potential sites for affordable housing",
+      "meetingId": "Meeting_6",
+      "meetingOrder": 6,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Builders Association",
+      "rawActorId": "Builders Association",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_377",
+      "itemId": "affordable_housing_Meeting_6_Sites_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss potential sites for affordable housing",
+      "meetingId": "Meeting_6",
+      "meetingOrder": 6,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Saltwater Serenades",
+      "rawActorId": "Saltwater Serenades",
+      "actorType": "organization",
+      "sentiment": -1.0,
+      "stance": "oppose",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Conflicts with tourism-focused short-term rentals.",
+      "reasonZh": "与面向游客的短租民宿利益发生直接冲突。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_388",
+      "itemId": "affordable_housing_Meeting_7_Debate_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Debate the conflict with short-term rentals",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_391",
+      "itemId": "affordable_housing_Meeting_7_Debate",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Debate the conflict with short-term rentals",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_394",
+      "itemId": "affordable_housing_Travel_Waveside_Townhomes_Completed_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the completed travel plans to Waveside Townhomes in Lomark",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_398",
+      "itemId": "affordable_housing_Meeting_8_Gather_Feedback_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Gather community feedback on housing needs",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_399",
+      "itemId": "affordable_housing_Meeting_8_Gather_Feedback_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Gather community feedback on housing needs",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_401",
+      "itemId": "affordable_housing_Meeting_8_Feedback",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Gather community feedback on housing needs",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_402",
+      "itemId": "affordable_housing_Meeting_8_Feedback",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Gather community feedback on housing needs",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_405",
+      "itemId": "affordable_housing_Travel_Tidewater_Flats_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss travel plans to Tidewater Flats in Lomark",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Strongly supports affordable housing for workers.",
+      "reasonZh": "强烈支持为基层工人兴建平价保障房。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_409",
+      "itemId": "affordable_housing_Travel_Tidewater_Flats",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Travel to Tidewater Flats in Lomark",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Strongly supports affordable housing for workers.",
+      "reasonZh": "强烈支持为基层工人兴建平价保障房。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_412",
+      "itemId": "affordable_housing_Meeting_9_Invite_Developers_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Invite housing developers",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Builders Association",
+      "rawActorId": "Builders Association",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_413",
+      "itemId": "affordable_housing_Meeting_9_Invite_Developers_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Invite housing developers",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_415",
+      "itemId": "affordable_housing_Meeting_9_Invite_Developers",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Invite housing developers",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Builders Association",
+      "rawActorId": "Builders Association",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_416",
+      "itemId": "affordable_housing_Meeting_9_Invite_Developers",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Invite housing developers",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Industrial Shipping",
+      "rawActorId": "Industrial Shipping",
+      "actorType": "organization",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Supports affordable housing for workers, which benefits large vessel operations.",
+      "reasonZh": "支持工人保障房建设，有助于稳定大型船队的用工需求。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_419",
+      "itemId": "affordable_housing_Travel_Tidewater_Flats_Completed_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the completed travel plans to Tidewater Flats in Lomark",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Strongly supports affordable housing for workers.",
+      "reasonZh": "强烈支持为基层工人兴建平价保障房。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_423",
+      "itemId": "affordable_housing_Meeting_10_Travel_Findings_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Report on travel findings and draft housing proposal suggestion",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_425",
+      "itemId": "affordable_housing_Meeting_10_Housing_Proposal",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Report on travel findings and draft housing proposal suggestion",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "affordable_housing",
+      "topicNameZh": "建设渔业工人保障房",
+      "topicCategory": "fishing",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "large vessel",
+        "small vessel"
+      ],
+      "reasonEn": "Feels committee should be doing more for blue-collar workers. Nephew is having trouble finding housing",
+      "reasonZh": "认为委员会应该多替蓝领工人办实事（他自己的侄子现在就正发愁租不到房）。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_428",
+      "itemId": "renaming_park_himark_Meeting_4_Name_Ideas_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Gather ideas for new name for the park",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "renaming_park_himark",
+      "topicNameZh": "更改城市公园名称",
+      "topicCategory": "ceremonial",
+      "actorId": "PTA",
+      "rawActorId": "PTA",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on children or education.",
+      "reasonZh": "纯属象征性举动，对儿童与学校教育没有直接影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_431",
+      "itemId": "renaming_park_himark_Meeting_4_Name_Ideas",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Gather ideas for new name for the park",
+      "meetingId": "Meeting_4",
+      "meetingOrder": 4,
+      "topicId": "renaming_park_himark",
+      "topicNameZh": "更改城市公园名称",
+      "topicCategory": "ceremonial",
+      "actorId": "PTA",
+      "rawActorId": "PTA",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on children or education.",
+      "reasonZh": "纯属象征性举动，对儿童与学校教育没有直接影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_488",
+      "itemId": "name_harbor_area_Meeting_10_Historical_Significance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Provide historical significance for naming the customs office",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "name_harbor_area",
+      "topicNameZh": "为风景港区正式命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on tourism or vessel operations.",
+      "reasonZh": "纯属象征性举动，对旅游业或船只作业都没有实际影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_490",
+      "itemId": "name_harbor_area_Meeting_10_Historical_Significance",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Provide historical significance for naming the customs office",
+      "meetingId": "Meeting_10",
+      "meetingOrder": 10,
+      "topicId": "name_harbor_area",
+      "topicNameZh": "为风景港区正式命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on tourism or vessel operations.",
+      "reasonZh": "纯属象征性举动，对旅游业或船只作业都没有实际影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_519",
+      "itemId": "name_harbor_area_Meeting_12_Public_Opinion_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Gather public opinion on name choices and plan the dedication event",
+      "meetingId": "Meeting_12",
+      "meetingOrder": 12,
+      "topicId": "name_harbor_area",
+      "topicNameZh": "为风景港区正式命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Supportive but also feels it is a distraction",
+      "reasonZh": "虽不反对，但也觉得搞改名会分散委员会办正事的精力。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_521",
+      "itemId": "name_harbor_area_Meeting_12_Public_Opinion",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Gather public opinion on name choices and plan the dedication event",
+      "meetingId": "Meeting_12",
+      "meetingOrder": 12,
+      "topicId": "name_harbor_area",
+      "topicNameZh": "为风景港区正式命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Supportive but also feels it is a distraction",
+      "reasonZh": "虽不反对，但也觉得搞改名会分散委员会办正事的精力。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_529",
+      "itemId": "name_inspection_office_Meeting_8_Importance_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss the importance of naming the inspection office",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "name_inspection_office",
+      "topicNameZh": "为港口检查办命名",
+      "topicCategory": "ceremonial",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on fishing or vessel operations.",
+      "reasonZh": "纯属象征性举动，对渔业或船只作业没有实际影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_531",
+      "itemId": "name_inspection_office_Meeting_8_Importance",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss the importance of naming the inspection office",
+      "meetingId": "Meeting_8",
+      "meetingOrder": 8,
+      "topicId": "name_inspection_office",
+      "topicNameZh": "为港口检查办命名",
+      "topicCategory": "ceremonial",
+      "actorId": "High Seas Fishing Inc.",
+      "rawActorId": "High Seas Fishing Inc.",
+      "actorType": "organization",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Symbolic gesture with no direct impact on fishing or vessel operations.",
+      "reasonZh": "纯属象征性举动，对渔业或船只作业没有实际影响。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_550",
+      "itemId": "name_inspection_office_Meeting_9_Community_Vote_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Organize a community vote on the name",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "name_inspection_office",
+      "topicNameZh": "为港口检查办命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Supportive but also feels it is a distraction",
+      "reasonZh": "虽不反对，但也觉得搞改名会分散委员会办正事的精力。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_552",
+      "itemId": "name_inspection_office_Meeting_9_Community_Vote",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Organize a community vote on the name",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "name_inspection_office",
+      "topicNameZh": "为港口检查办命名",
+      "topicCategory": "ceremonial",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.0,
+      "stance": "neutral",
+      "industries": [],
+      "reasonEn": "Supportive but also feels it is a distraction",
+      "reasonZh": "虽不反对，但也觉得搞改名会分散委员会办正事的精力。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_583",
+      "itemId": "marine_life_deck_Meeting_12_Environmental_Impact_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Present findings from the environmental impact study",
+      "meetingId": "Meeting_12",
+      "meetingOrder": 12,
+      "topicId": "marine_life_deck",
+      "topicNameZh": "建设海洋生态观景台",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Prefers resources to be allocated toward the fishing industry.",
+      "reasonZh": "主张把有限的公共资金优先投向渔业基础设施。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_585",
+      "itemId": "marine_life_deck_Meeting_12_Environmental_Impact_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Present findings from the environmental impact study",
+      "meetingId": "Meeting_12",
+      "meetingOrder": 12,
+      "topicId": "marine_life_deck",
+      "topicNameZh": "建设海洋生态观景台",
+      "topicCategory": "tourism",
+      "actorId": "Teddy Goldstein",
+      "rawActorId": "Teddy Goldstein",
+      "actorType": "person",
+      "sentiment": -0.5,
+      "stance": "oppose",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Prefers resources to be allocated toward the fishing industry.",
+      "reasonZh": "主张把有限的公共资金优先投向渔业基础设施。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_628",
+      "itemId": "heritage_walking_tour_Meeting_7_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss and outline the proposed heritage walking tour route and main landmarks",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "heritage_walking_tour",
+      "topicNameZh": "开发历史文化徒步游",
+      "topicCategory": "tourism",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes it will enhance the cultural appeal and attract more visitors.",
+      "reasonZh": "认为这能提升当地文化吸引力，带来更多游客。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_632",
+      "itemId": "heritage_walking_tour_Meeting_7_Outline",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss and outline the proposed heritage walking tour route and main landmarks",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "heritage_walking_tour",
+      "topicNameZh": "开发历史文化徒步游",
+      "topicCategory": "tourism",
+      "actorId": "Daughters of Port Grove",
+      "rawActorId": "Daughters of Port Grove",
+      "actorType": "organization",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes it will enhance the cultural appeal and attract more visitors.",
+      "reasonZh": "认为这能提升当地文化吸引力，带来更多游客。",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_665",
+      "itemId": "waterfront_market_Meeting_7_Benefits_Feasibility",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss the benefits and feasibility of establishing a waterfront market",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "waterfront_market",
+      "topicNameZh": "新建海滨特色集市",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Strongly supports as it could benefit small vessel",
+      "reasonZh": "强烈支持，认为能给小型渔船带来实惠销路。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_695",
+      "itemId": "waterfront_market_Meeting_9_Report_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Plan a detailed plan for the market, including layout and vendor requirements",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "waterfront_market",
+      "topicNameZh": "新建海滨特色集市",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Strongly supports as it could benefit small vessel",
+      "reasonZh": "强烈支持，认为能给小型渔船带来实惠销路。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_697",
+      "itemId": "waterfront_market_Meeting_9_Report",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Plan a detailed plan for the market, including layout and vendor requirements",
+      "meetingId": "Meeting_9",
+      "meetingOrder": 9,
+      "topicId": "waterfront_market",
+      "topicNameZh": "新建海滨特色集市",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 1.0,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Strongly supports as it could benefit small vessel",
+      "reasonZh": "强烈支持，认为能给小型渔船带来实惠销路。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_701",
+      "itemId": "concert_Meeting_7_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Discuss any issues with concert. Discuss needs to get community feedback on concerns",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "concert",
+      "topicNameZh": "筹办社区露天音乐会",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes concerts can bring community together but cautious about potential disruptions.",
+      "reasonZh": "认为音乐会能凝聚社区人气，但对噪音与秩序干扰保持谨慎。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_704",
+      "itemId": "concert_Meeting_7_Concert_Issues",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Discuss any issues with concert. Discuss needs to get community feedback on concerns",
+      "meetingId": "Meeting_7",
+      "meetingOrder": 7,
+      "topicId": "concert",
+      "topicNameZh": "筹办社区露天音乐会",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes concerts can bring community together but cautious about potential disruptions.",
+      "reasonZh": "认为音乐会能凝聚社区人气，但对噪音与秩序干扰保持谨慎。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_723",
+      "itemId": "concert_Meeting_16_Road_Closures_Discussion",
+      "kind": "discussion",
+      "kindZh": "公开讨论",
+      "itemTitle": "Status of road closures and traffic issues for concert",
+      "meetingId": "Meeting_16",
+      "meetingOrder": 16,
+      "topicId": "concert",
+      "topicNameZh": "筹办社区露天音乐会",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes concerts can bring community together but cautious about potential disruptions.",
+      "reasonZh": "认为音乐会能凝聚社区人气，但对噪音与秩序干扰保持谨慎。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "part_725",
+      "itemId": "concert_Meeting_16_Road_Closures",
+      "kind": "plan",
+      "kindZh": "行动计划",
+      "itemTitle": "Status of road closures and traffic issues for concert",
+      "meetingId": "Meeting_16",
+      "meetingOrder": 16,
+      "topicId": "concert",
+      "topicNameZh": "筹办社区露天音乐会",
+      "topicCategory": "tourism",
+      "actorId": "Ed Helpsford",
+      "rawActorId": "Ed Helpsford",
+      "actorType": "person",
+      "sentiment": 0.5,
+      "stance": "support",
+      "industries": [
+        "tourism"
+      ],
+      "reasonEn": "Believes concerts can bring community together but cautious about potential disruptions.",
+      "reasonZh": "认为音乐会能凝聚社区人气，但对噪音与秩序干扰保持谨慎。",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "35889363",
+      "label": "Harbor Route Solutions",
+      "isNamedLandmark": true,
+      "zone": "industrial",
+      "zoneZh": "工业与渔港作业区",
+      "zoneDetail": null,
+      "city": "Haacklee",
+      "lon": -165.680418,
+      "lat": 38.989466,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "2519420987",
+      "label": "The Bait & Stich",
+      "isNamedLandmark": true,
+      "zone": "tourism",
+      "zoneZh": "旅游景区与餐饮地标",
+      "zoneDetail": "restaurant",
+      "city": "Port Grove",
+      "lon": -165.957039,
+      "lat": 39.094819,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48468290",
+      "label": "Waveside Townhomes",
+      "isNamedLandmark": true,
+      "zone": "residential",
+      "zoneZh": "居民生活区",
+      "zoneDetail": null,
+      "city": "Lomark",
+      "lon": -165.600677,
+      "lat": 39.525001,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48480127",
+      "label": "Tidewater Flats",
+      "isNamedLandmark": true,
+      "zone": "residential",
+      "zoneZh": "居民生活区",
+      "zoneDetail": null,
+      "city": "Lomark",
+      "lon": -165.570668,
+      "lat": 39.539331,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "30188848",
+      "label": "Anchor Way Grill",
+      "isNamedLandmark": true,
+      "zone": "tourism",
+      "zoneZh": "旅游景区与餐饮地标",
+      "zoneDetail": "restaurant",
+      "city": "Himark",
+      "lon": -165.890243,
+      "lat": 39.666939,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "9196630064",
+      "label": "Himark City Hall",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "city hall",
+      "city": "Himark",
+      "lon": -165.884104,
+      "lat": 39.66355,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48475647",
+      "label": "Lomark Civic Plaza",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "city hall",
+      "city": "Lomark",
+      "lon": -165.597194,
+      "lat": 39.521993,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "581717431",
+      "label": "Tropics Environmental Hub",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "environmental",
+      "city": "Centralia",
+      "lon": -164.561002,
+      "lat": 39.275134,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "37828755",
+      "label": "Dock & Roll Hall of Fame",
+      "isNamedLandmark": true,
+      "zone": "tourism",
+      "zoneZh": "旅游景区与餐饮地标",
+      "zoneDetail": "restaurant",
+      "city": "Paackland",
+      "lon": -164.358079,
+      "lat": 39.425973,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Haacklee Ferry Terminal",
+      "label": "Haacklee Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -165.690525,
+      "lat": 38.986193,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "South Paackland Ferry Terminal",
+      "label": "South Paackland Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -164.561771,
+      "lat": 39.085917,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "582184557",
+      "label": "Pacific Nature Bureau",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "environmental",
+      "city": "Centralia",
+      "lon": -164.563348,
+      "lat": 39.271829,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "581853838",
+      "label": "Jordan Administrative Center",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "",
+      "city": "Centralia",
+      "lon": -164.56191,
+      "lat": 39.271379,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "37826661",
+      "label": "Paackland Post Office",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "post office",
+      "city": "Paackland",
+      "lon": -164.371233,
+      "lat": 39.422028,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Suna Spit",
+      "label": "Suna Spit",
+      "isNamedLandmark": true,
+      "zone": "connector",
+      "zoneZh": "轮渡与高速交通枢纽",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -165.756771,
+      "lat": 39.59424,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "36988183",
+      "label": "Port Grove Customs House",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "customs",
+      "city": "Port Grove",
+      "lon": -165.955369,
+      "lat": 39.095781,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48534978",
+      "label": "Lomark Post Office",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "post office",
+      "city": "Lomark",
+      "lon": -165.586903,
+      "lat": 39.511544,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "30179401",
+      "label": "Himark Customs",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "customs",
+      "city": "Himark",
+      "lon": -165.881938,
+      "lat": 39.657052,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Port Grove Ferry Terminal",
+      "label": "Port Grove Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -165.954454,
+      "lat": 39.09222,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Paackland Ferry Terminal",
+      "label": "Paackland Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -164.408925,
+      "lat": 39.440779,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Himark Ferry Terminal",
+      "label": "Himark Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -165.885612,
+      "lat": 39.655649,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48591000",
+      "label": "Port Authority Office",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "customs",
+      "city": "Lomark",
+      "lon": -165.57641,
+      "lat": 39.538563,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "Lomark Ferry Terminal",
+      "label": "Lomark Ferry Terminal",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": null,
+      "city": "",
+      "lon": -165.562861,
+      "lat": 39.523267,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48511194",
+      "label": "站点 #48511194",
+      "isNamedLandmark": false,
+      "zone": "commercial",
+      "zoneZh": "商业与集市区",
+      "zoneDetail": null,
+      "city": "Lomark",
+      "lon": -165.60035,
+      "lat": 39.550457,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "37866955",
+      "label": "Paackland City Hall",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "city hall",
+      "city": "Paackland",
+      "lon": -164.336058,
+      "lat": 39.412414,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "35889122",
+      "label": "站点 #35889122",
+      "isNamedLandmark": false,
+      "zone": "residential",
+      "zoneZh": "居民生活区",
+      "zoneDetail": null,
+      "city": "Haacklee",
+      "lon": -165.690231,
+      "lat": 39.004598,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "4978801697",
+      "label": "Himark Postal Station",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "post office",
+      "city": "Himark",
+      "lon": -165.882766,
+      "lat": 39.661523,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "582261047",
+      "label": "Centralia Post Office",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "post office",
+      "city": "Centralia",
+      "lon": -164.577302,
+      "lat": 39.260245,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "35885796",
+      "label": "站点 #35885796",
+      "isNamedLandmark": false,
+      "zone": "industrial",
+      "zoneZh": "工业与渔港作业区",
+      "zoneDetail": null,
+      "city": "Haacklee",
+      "lon": -165.679286,
+      "lat": 38.996447,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "48580702",
+      "label": "站点 #48580702",
+      "isNamedLandmark": false,
+      "zone": "commercial",
+      "zoneZh": "商业与集市区",
+      "zoneDetail": null,
+      "city": "Lomark",
+      "lon": -165.599642,
+      "lat": 39.550885,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "12629409643",
+      "label": "站点 #12629409643",
+      "isNamedLandmark": false,
+      "zone": "industrial",
+      "zoneZh": "工业与渔港作业区",
+      "zoneDetail": null,
+      "city": "Lomark",
+      "lon": -165.591971,
+      "lat": 39.555853,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "35877808",
+      "label": "Haacklee Inspection Bureau",
+      "isNamedLandmark": true,
+      "zone": "government",
+      "zoneZh": "政府与公共行政区",
+      "zoneDetail": "inspections",
+      "city": "Haacklee",
+      "lon": -165.687809,
+      "lat": 38.989937,
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      }
+    },
+    {
+      "id": "36988137",
+      "label": "Harbor Bistro",
+      "isNamedLandmark": true,
+      "zone": "commercial",
+      "zoneZh": "商业与集市区",
+      "zoneDetail": "restaurant",
+      "city": "Port Grove",
+      "lon": -165.956074,
+      "lat": 39.095382,
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip_177",
+      "personId": "Carol Limpet",
+      "rawDate": "0040-04-01",
+      "yearPrefix": "0040",
+      "normDate": "2040-04-01",
+      "monthDay": "04-01",
+      "start": "09:00:00",
+      "end": "21:00:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "37828755",
+          "label": "Dock & Roll Hall of Fame",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Paackland",
+          "lon": -164.358079,
+          "lat": 39.425973,
+          "time": "0040-04-01 11:35:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "37866955",
+          "label": "Paackland City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Paackland",
+          "lon": -164.336058,
+          "lat": 39.412414,
+          "time": "0040-04-01 11:49:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "37826661",
+          "label": "Paackland Post Office",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Paackland",
+          "lon": -164.371233,
+          "lat": 39.422028,
+          "time": "0040-04-01 12:04:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Paackland Ferry Terminal",
+          "label": "Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.408925,
+          "lat": 39.440779,
+          "time": "0040-04-01 15:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Lomark Ferry Terminal",
+          "label": "Lomark Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.562861,
+          "lat": 39.523267,
+          "time": "0040-04-01 21:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "48580702",
+          "label": "站点 #48580702",
+          "isNamedLandmark": false,
+          "zone": "commercial",
+          "zoneZh": "商业与集市区",
+          "city": "Lomark",
+          "lon": -165.599642,
+          "lat": 39.550885,
+          "time": "0040-04-01 21:00:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "tourism",
+        "government",
+        "commercial"
+      ],
+      "namedStops": [
+        "Dock & Roll Hall of Fame",
+        "Paackland City Hall",
+        "Paackland Post Office",
+        "Paackland Ferry Terminal",
+        "Lomark Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_146",
+      "personId": "Simone Kat",
+      "rawDate": "0040-04-06",
+      "yearPrefix": "0040",
+      "normDate": "2040-04-06",
+      "monthDay": "04-06",
+      "start": "06:09:00",
+      "end": "07:36:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "9196630064",
+          "label": "Himark City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.884104,
+          "lat": 39.66355,
+          "time": "0040-04-06 06:54:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "30179401",
+          "label": "Himark Customs",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.881938,
+          "lat": 39.657052,
+          "time": "0040-04-06 06:54:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "4978801697",
+          "label": "Himark Postal Station",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.882766,
+          "lat": 39.661523,
+          "time": "0040-04-06 06:54:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-04-06 07:36:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-04-06 07:36:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "connector"
+      ],
+      "namedStops": [
+        "Himark City Hall",
+        "Himark Customs",
+        "Himark Postal Station",
+        "Port Grove Customs House",
+        "Suna Spit"
+      ]
+    },
+    {
+      "id": "trip_267",
+      "personId": "Simone Kat",
+      "rawDate": "0040-04-08",
+      "yearPrefix": "0040",
+      "normDate": "2040-04-08",
+      "monthDay": "04-08",
+      "start": "07:53:00",
+      "end": "09:48:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "4978801697",
+          "label": "Himark Postal Station",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.882766,
+          "lat": 39.661523,
+          "time": "0040-04-08 08:47:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Lomark Ferry Terminal",
+          "label": "Lomark Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.562861,
+          "lat": 39.523267,
+          "time": "0040-04-08 08:47:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "30179401",
+          "label": "Himark Customs",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.881938,
+          "lat": 39.657052,
+          "time": "0040-04-08 09:14:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-04-08 09:48:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-04-08 09:48:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "9196630064",
+          "label": "Himark City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.884104,
+          "lat": 39.66355,
+          "time": "0040-04-08 09:48:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "connector"
+      ],
+      "namedStops": [
+        "Himark Postal Station",
+        "Lomark Ferry Terminal",
+        "Himark Customs",
+        "Port Grove Customs House",
+        "Suna Spit",
+        "Himark City Hall"
+      ]
+    },
+    {
+      "id": "trip_47",
+      "personId": "Simone Kat",
+      "rawDate": "0040-04-10",
+      "yearPrefix": "0040",
+      "normDate": "2040-04-10",
+      "monthDay": "04-10",
+      "start": "06:38:00",
+      "end": "09:31:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "30179401",
+          "label": "Himark Customs",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.881938,
+          "lat": 39.657052,
+          "time": "0040-04-10 07:50:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "4978801697",
+          "label": "Himark Postal Station",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.882766,
+          "lat": 39.661523,
+          "time": "0040-04-10 08:38:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-04-10 09:31:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-04-10 09:31:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "30188848",
+          "label": "Anchor Way Grill",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Himark",
+          "lon": -165.890243,
+          "lat": 39.666939,
+          "time": "0040-04-10 09:31:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "connector",
+        "tourism"
+      ],
+      "namedStops": [
+        "Himark Customs",
+        "Himark Postal Station",
+        "Port Grove Customs House",
+        "Suna Spit",
+        "Anchor Way Grill"
+      ]
+    },
+    {
+      "id": "trip_106",
+      "personId": "Tante Titan",
+      "rawDate": "0040-04-19",
+      "yearPrefix": "0040",
+      "normDate": "2040-04-19",
+      "monthDay": "04-19",
+      "start": "07:00:00",
+      "end": "19:00:00",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "30188848",
+          "label": "Anchor Way Grill",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Himark",
+          "lon": -165.890243,
+          "lat": 39.666939,
+          "time": "0040-04-19 11:26:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-04-19 11:57:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-04-19 11:57:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "9196630064",
+          "label": "Himark City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.884104,
+          "lat": 39.66355,
+          "time": "0040-04-19 11:57:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Port Grove Ferry Terminal",
+          "label": "Port Grove Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.954454,
+          "lat": 39.09222,
+          "time": "0040-04-19 12:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-04-19 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "South Paackland Ferry Terminal",
+          "label": "South Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.561771,
+          "lat": 39.085917,
+          "time": "0040-04-19 19:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "tourism",
+        "government",
+        "connector"
+      ],
+      "namedStops": [
+        "Anchor Way Grill",
+        "Port Grove Customs House",
+        "Suna Spit",
+        "Himark City Hall",
+        "Port Grove Ferry Terminal",
+        "Haacklee Ferry Terminal",
+        "South Paackland Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_149",
+      "personId": "Seal",
+      "rawDate": "0040-05-06",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-06",
+      "monthDay": "05-06",
+      "start": "14:00:00",
+      "end": "19:00:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "35877808",
+          "label": "Haacklee Inspection Bureau",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Haacklee",
+          "lon": -165.687809,
+          "lat": 38.989937,
+          "time": "0040-05-06 22:51:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-05-06 23:57:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "2519420987",
+          "label": "The Bait & Stich",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Port Grove",
+          "lon": -165.957039,
+          "lat": 39.094819,
+          "time": "0040-05-07 02:38:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Port Grove Ferry Terminal",
+          "label": "Port Grove Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.954454,
+          "lat": 39.09222,
+          "time": "0040-05-07 10:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-05-07 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "South Paackland Ferry Terminal",
+          "label": "South Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.561771,
+          "lat": 39.085917,
+          "time": "0040-05-07 19:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "tourism"
+      ],
+      "namedStops": [
+        "Haacklee Inspection Bureau",
+        "Port Grove Customs House",
+        "The Bait & Stich",
+        "Port Grove Ferry Terminal",
+        "Haacklee Ferry Terminal",
+        "South Paackland Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_274",
+      "personId": "Simone Kat",
+      "rawDate": "0040-05-10",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-10",
+      "monthDay": "05-10",
+      "start": "07:06:00",
+      "end": "08:57:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "12629409643",
+          "label": "站点 #12629409643",
+          "isNamedLandmark": false,
+          "zone": "industrial",
+          "zoneZh": "工业与渔港作业区",
+          "city": "Lomark",
+          "lon": -165.591971,
+          "lat": 39.555853,
+          "time": "0040-05-10 07:45:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "48591000",
+          "label": "Port Authority Office",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Lomark",
+          "lon": -165.57641,
+          "lat": 39.538563,
+          "time": "0040-05-10 08:57:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "industrial",
+        "government"
+      ],
+      "namedStops": [
+        "Port Authority Office"
+      ]
+    },
+    {
+      "id": "trip_114",
+      "personId": "Simone Kat",
+      "rawDate": "0040-05-14",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-14",
+      "monthDay": "05-14",
+      "start": "07:31:00",
+      "end": "10:21:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "48534978",
+          "label": "Lomark Post Office",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Lomark",
+          "lon": -165.586903,
+          "lat": 39.511544,
+          "time": "0040-05-14 10:21:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government"
+      ],
+      "namedStops": [
+        "Lomark Post Office"
+      ]
+    },
+    {
+      "id": "trip_224",
+      "personId": "Carol Limpet",
+      "rawDate": "0040-05-18",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-18",
+      "monthDay": "05-18",
+      "start": "07:08:00",
+      "end": "07:37:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "30179401",
+          "label": "Himark Customs",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.881938,
+          "lat": 39.657052,
+          "time": "0040-05-18 07:21:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-05-18 07:37:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "9196630064",
+          "label": "Himark City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.884104,
+          "lat": 39.66355,
+          "time": "0040-05-18 07:37:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "48511194",
+          "label": "站点 #48511194",
+          "isNamedLandmark": false,
+          "zone": "commercial",
+          "zoneZh": "商业与集市区",
+          "city": "Lomark",
+          "lon": -165.60035,
+          "lat": 39.550457,
+          "time": "0040-05-18 07:37:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "connector",
+        "commercial"
+      ],
+      "namedStops": [
+        "Himark Customs",
+        "Suna Spit",
+        "Himark City Hall"
+      ]
+    },
+    {
+      "id": "trip_65",
+      "personId": "Simone Kat",
+      "rawDate": "0040-05-23",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-23",
+      "monthDay": "05-23",
+      "start": "06:19:00",
+      "end": "08:27:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "2519420987",
+          "label": "The Bait & Stich",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Port Grove",
+          "lon": -165.957039,
+          "lat": 39.094819,
+          "time": "0040-05-23 07:22:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-05-23 07:22:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-05-23 08:27:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "tourism",
+        "government"
+      ],
+      "namedStops": [
+        "The Bait & Stich",
+        "Haacklee Ferry Terminal",
+        "Port Grove Customs House"
+      ]
+    },
+    {
+      "id": "trip_20",
+      "personId": "Simone Kat",
+      "rawDate": "0040-05-27",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-27",
+      "monthDay": "05-27",
+      "start": "06:07:00",
+      "end": "13:00:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-05-27 06:46:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-05-27 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government"
+      ],
+      "namedStops": [
+        "Port Grove Customs House",
+        "Haacklee Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_138",
+      "personId": "Simone Kat",
+      "rawDate": "0040-05-28",
+      "yearPrefix": "0040",
+      "normDate": "2040-05-28",
+      "monthDay": "05-28",
+      "start": "07:15:00",
+      "end": "08:40:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "35885796",
+          "label": "站点 #35885796",
+          "isNamedLandmark": false,
+          "zone": "industrial",
+          "zoneZh": "工业与渔港作业区",
+          "city": "Haacklee",
+          "lon": -165.679286,
+          "lat": 38.996447,
+          "time": "0040-05-28 07:15:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-05-28 08:40:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "industrial",
+        "government"
+      ],
+      "namedStops": [
+        "Port Grove Customs House"
+      ]
+    },
+    {
+      "id": "trip_116",
+      "personId": "Teddy Goldstein",
+      "rawDate": "0040-06-01",
+      "yearPrefix": "0040",
+      "normDate": "2040-06-01",
+      "monthDay": "06-01",
+      "start": "07:07:00",
+      "end": "13:00:00",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-06-01 07:07:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "48591000",
+          "label": "Port Authority Office",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Lomark",
+          "lon": -165.57641,
+          "lat": 39.538563,
+          "time": "0040-06-01 07:39:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Lomark Ferry Terminal",
+          "label": "Lomark Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.562861,
+          "lat": 39.523267,
+          "time": "0040-06-01 11:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Himark Ferry Terminal",
+          "label": "Himark Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.885612,
+          "lat": 39.655649,
+          "time": "0040-06-01 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "30179401",
+          "label": "Himark Customs",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.881938,
+          "lat": 39.657052,
+          "time": "0040-06-01 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "30188848",
+          "label": "Anchor Way Grill",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Himark",
+          "lon": -165.890243,
+          "lat": 39.666939,
+          "time": "0040-06-01 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "connector",
+        "government",
+        "tourism"
+      ],
+      "namedStops": [
+        "Suna Spit",
+        "Port Authority Office",
+        "Lomark Ferry Terminal",
+        "Himark Ferry Terminal",
+        "Himark Customs",
+        "Anchor Way Grill"
+      ]
+    },
+    {
+      "id": "trip_22",
+      "personId": "Simone Kat",
+      "rawDate": "0040-06-03",
+      "yearPrefix": "0040",
+      "normDate": "2040-06-03",
+      "monthDay": "06-03",
+      "start": "07:46:00",
+      "end": "09:33:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "35889122",
+          "label": "站点 #35889122",
+          "isNamedLandmark": false,
+          "zone": "residential",
+          "zoneZh": "居民生活区",
+          "city": "Haacklee",
+          "lon": -165.690231,
+          "lat": 39.004598,
+          "time": "0040-06-03 07:46:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-06-03 09:33:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "residential",
+        "government"
+      ],
+      "namedStops": [
+        "Port Grove Customs House"
+      ]
+    },
+    {
+      "id": "trip_33",
+      "personId": "Tante Titan",
+      "rawDate": "0040-06-04",
+      "yearPrefix": "0040",
+      "normDate": "2040-06-04",
+      "monthDay": "06-04",
+      "start": "07:00:00",
+      "end": "19:00:00",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "48475647",
+          "label": "Lomark Civic Plaza",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Lomark",
+          "lon": -165.597194,
+          "lat": 39.521993,
+          "time": "0040-06-04 09:19:12",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-06-04 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "South Paackland Ferry Terminal",
+          "label": "South Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.561771,
+          "lat": 39.085917,
+          "time": "0040-06-04 19:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government"
+      ],
+      "namedStops": [
+        "Lomark Civic Plaza",
+        "Haacklee Ferry Terminal",
+        "South Paackland Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_188",
+      "personId": "Carol Limpet",
+      "rawDate": "0040-06-20",
+      "yearPrefix": "0040",
+      "normDate": "2040-06-20",
+      "monthDay": "06-20",
+      "start": "09:00:00",
+      "end": "21:00:00",
+      "inSources": {
+        "filah": true,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "582184557",
+          "label": "Pacific Nature Bureau",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Centralia",
+          "lon": -164.563348,
+          "lat": 39.271829,
+          "time": "0040-06-20 14:13:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "581853838",
+          "label": "Jordan Administrative Center",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Centralia",
+          "lon": -164.56191,
+          "lat": 39.271379,
+          "time": "0040-06-20 14:13:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "581717431",
+          "label": "Tropics Environmental Hub",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Centralia",
+          "lon": -164.561002,
+          "lat": 39.275134,
+          "time": "0040-06-20 14:25:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "582261047",
+          "label": "Centralia Post Office",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Centralia",
+          "lon": -164.577302,
+          "lat": 39.260245,
+          "time": "0040-06-20 14:38:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "South Paackland Ferry Terminal",
+          "label": "South Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.561771,
+          "lat": 39.085917,
+          "time": "0040-06-20 19:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-06-20 21:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "48511194",
+          "label": "站点 #48511194",
+          "isNamedLandmark": false,
+          "zone": "commercial",
+          "zoneZh": "商业与集市区",
+          "city": "Lomark",
+          "lon": -165.60035,
+          "lat": 39.550457,
+          "time": "0040-06-20 21:00:00",
+          "inSources": {
+            "filah": true,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "commercial"
+      ],
+      "namedStops": [
+        "Pacific Nature Bureau",
+        "Jordan Administrative Center",
+        "Tropics Environmental Hub",
+        "Centralia Post Office",
+        "South Paackland Ferry Terminal",
+        "Haacklee Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_178",
+      "personId": "Tante Titan",
+      "rawDate": "0040-06-22",
+      "yearPrefix": "0040",
+      "normDate": "2040-06-22",
+      "monthDay": "06-22",
+      "start": "07:00:00",
+      "end": "19:00:00",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "36988183",
+          "label": "Port Grove Customs House",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Port Grove",
+          "lon": -165.955369,
+          "lat": 39.095781,
+          "time": "0040-06-22 10:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Suna Spit",
+          "label": "Suna Spit",
+          "isNamedLandmark": true,
+          "zone": "connector",
+          "zoneZh": "轮渡与高速交通枢纽",
+          "city": "",
+          "lon": -165.756771,
+          "lat": 39.59424,
+          "time": "0040-06-22 10:23:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "4978801697",
+          "label": "Himark Postal Station",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Himark",
+          "lon": -165.882766,
+          "lat": 39.661523,
+          "time": "0040-06-22 10:23:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "36988137",
+          "label": "Harbor Bistro",
+          "isNamedLandmark": true,
+          "zone": "commercial",
+          "zoneZh": "商业与集市区",
+          "city": "Port Grove",
+          "lon": -165.956074,
+          "lat": 39.095382,
+          "time": "0040-06-22 10:23:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "2519420987",
+          "label": "The Bait & Stich",
+          "isNamedLandmark": true,
+          "zone": "tourism",
+          "zoneZh": "旅游景区与餐饮地标",
+          "city": "Port Grove",
+          "lon": -165.957039,
+          "lat": 39.094819,
+          "time": "0040-06-22 11:48:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Port Grove Ferry Terminal",
+          "label": "Port Grove Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.954454,
+          "lat": 39.09222,
+          "time": "0040-06-22 12:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "Haacklee Ferry Terminal",
+          "label": "Haacklee Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -165.690525,
+          "lat": 38.986193,
+          "time": "0040-06-22 13:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        },
+        {
+          "placeId": "South Paackland Ferry Terminal",
+          "label": "South Paackland Ferry Terminal",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "",
+          "lon": -164.561771,
+          "lat": 39.085917,
+          "time": "0040-06-22 19:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government",
+        "connector",
+        "commercial",
+        "tourism"
+      ],
+      "namedStops": [
+        "Port Grove Customs House",
+        "Suna Spit",
+        "Himark Postal Station",
+        "Harbor Bistro",
+        "The Bait & Stich",
+        "Port Grove Ferry Terminal",
+        "Haacklee Ferry Terminal",
+        "South Paackland Ferry Terminal"
+      ]
+    },
+    {
+      "id": "trip_227",
+      "personId": "Tante Titan",
+      "rawDate": "0040-07-16",
+      "yearPrefix": "0040",
+      "normDate": "2040-07-16",
+      "monthDay": "07-16",
+      "start": "07:28:00",
+      "end": "08:00:00",
+      "inSources": {
+        "filah": false,
+        "trout": true,
+        "journalist": true
+      },
+      "stops": [
+        {
+          "placeId": "37866955",
+          "label": "Paackland City Hall",
+          "isNamedLandmark": true,
+          "zone": "government",
+          "zoneZh": "政府与公共行政区",
+          "city": "Paackland",
+          "lon": -164.336058,
+          "lat": 39.412414,
+          "time": "0040-07-16 08:00:00",
+          "inSources": {
+            "filah": false,
+            "trout": true,
+            "journalist": true
+          }
+        }
+      ],
+      "zonesVisited": [
+        "government"
+      ],
+      "namedStops": [
+        "Paackland City Hall"
+      ]
+    }
+  ]
+}
